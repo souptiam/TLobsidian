@@ -1,0 +1,37 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"notes 01-09-25\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 717036
+      }
+    },
+    {
+      "query": "path:\"units/harry/unit 4\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 15732495
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": -3,
+  "nodeSizeMultiplier": 1.49054054054054,
+  "lineSizeMultiplier": 5,
+  "collapse-forces": false,
+  "centerStrength": 1,
+  "repelStrength": 0,
+  "linkStrength": 0,
+  "linkDistance": 500,
+  "scale": 2.070709249745317,
+  "close": false
+}
